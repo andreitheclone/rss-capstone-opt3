@@ -142,14 +142,3 @@ For 100 devices, enroll each identity with an independently generated random key
 | Cost | 32-byte tag (64 printable hex characters), extra JSON/schema/HMAC work, per-device keys | Handshake traffic and per-record framing/tag; TCP/TLS state and certificate management |
 
 Session 4's TLS record authentication is a channel property and does not replace the per-sensor enrollment and durable application sequence checks used here.
-
-## Hand-in checklist
-
-- `src/iot_sender.py` and `src/iot_gateway.py`: edited copies.
-- `evidence/sender.diff` and `evidence/gateway.diff`: diffs against the untouched originals.
-- `evidence/test_vectors.jsonl`, `evidence/gateway_rejections.jsonl`: fixture results and rejection reasons.
-- `evidence/reboot_test.json`: counter restart result.
-- `evidence/local_udp_demo.json`: generated when the localhost UDP demo is run in the VM.
-- `evidence/benchmark_local.json`: local overhead estimate; replace/supplement it with VM network measurements.
-- `src/summarize_network.py`: summarizes fresh plain and authenticated gateway logs.
-- Do not include `keys/` or SQLite databases in the submission.
