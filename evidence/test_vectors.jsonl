@@ -1,0 +1,7 @@
+{"decision": "accepted", "expected": "accepted", "passed": true, "reason": "ok", "test": "valid_sensor_A"}
+{"decision": "accepted", "expected": "accepted", "passed": true, "reason": "ok", "test": "valid_sensor_B"}
+{"decision": "rejected", "expected": "rejected", "passed": true, "reason": "bad_hmac", "test": "changed_reading"}
+{"decision": "rejected", "expected": "rejected", "passed": true, "reason": "bad_hmac", "test": "wrong_key"}
+{"decision": "rejected", "expected": "rejected", "passed": true, "reason": "missing_tag", "test": "missing_tag"}
+{"decision": "rejected", "expected": "rejected", "passed": true, "reason": "old_or_repeated_sequence", "test": "repeated_message"}
+{"decision": "rejected", "expected": "rejected", "passed": true, "reason": "stale_timestamp", "test": "stale_timestamp"}

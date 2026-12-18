@@ -1,0 +1,5 @@
+{"decision": "rejected", "event": "iot_auth_rejection", "reason": "bad_hmac", "test": "changed_reading"}
+{"decision": "rejected", "event": "iot_auth_rejection", "reason": "bad_hmac", "test": "wrong_key"}
+{"decision": "rejected", "event": "iot_auth_rejection", "reason": "missing_tag", "test": "missing_tag"}
+{"decision": "rejected", "event": "iot_auth_rejection", "reason": "old_or_repeated_sequence", "test": "repeated_message"}
+{"decision": "rejected", "event": "iot_auth_rejection", "reason": "stale_timestamp", "test": "stale_timestamp"}

@@ -1,0 +1,9 @@
+{
+  "scope": "two sender processes and gateway over localhost UDP; not Mininet WLAN",
+  "accepted_by_device": {
+    "sensor-A": 3,
+    "sensor-B": 3
+  },
+  "rejections": 0,
+  "passed": true
+}

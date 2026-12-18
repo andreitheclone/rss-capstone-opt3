@@ -1,0 +1,1 @@
+Not run in the managed host shell: UDP socket creation is blocked by the execution environment (PermissionError: Operation not permitted). Run python3 src/run_local_demo.py inside the Ubuntu VM, where local UDP sockets are available. This file is a limitation note, not a pass result.

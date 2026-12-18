@@ -1,0 +1,15 @@
+{
+  "sender_sequences_after_two_process_style_reopens": [
+    1,
+    2
+  ],
+  "gateway_after_reopen": [
+    "accepted",
+    "accepted"
+  ],
+  "reset_sequence_decision": [
+    "rejected",
+    "old_or_repeated_sequence"
+  ],
+  "passed": true
+}

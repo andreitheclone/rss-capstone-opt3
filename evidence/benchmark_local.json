@@ -1,0 +1,10 @@
+{
+  "scope": "in-process loopback-style verifier benchmark, no UDP/WLAN",
+  "messages": 5000,
+  "plain_bytes_per_message": 65,
+  "hmac_bytes_per_message": 138,
+  "hmac_verification_median_us": 8.486,
+  "hmac_end_to_end_software_median_ms": 0.008636,
+  "plain_gateway_crypto_verification_us": 0,
+  "plain_end_to_end_not_measured": true
+}
